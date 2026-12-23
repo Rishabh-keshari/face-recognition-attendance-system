@@ -1,6 +1,6 @@
-numpy==2.5.5
-opencv-contrib-python==5.1.0.95
-pandas==3.1.2
-pillow==13.0.0
-python-dateutil==4.0.0
-tzdata==2026.6
+numpy
+opencv-contrib-python
+pandas
+pillow
+python-dateutil
+tzdata
