@@ -1,6 +1,4 @@
 numpy
-opencv-contrib-python
 pandas
-pillow
-python-dateutil
-tzdata
+Pillow
+opencv-contrib-python
