@@ -8,13 +8,16 @@ __pycache__/
 # Testing
 .pytest_cache/
 
-# Local configuration and secrets
+# Local configuration
 .env
 
-# Runtime data
-data/*
+# Application data - never upload biometric data
+data/**
 !data/**/
 !data/**/.gitkeep
 
 # Logs
 *.log
+
+# Windows
+Thumbs.db
