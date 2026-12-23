@@ -19,7 +19,7 @@ ATTENDANCE_DIR = DATA_DIR / "attendance"
 # Data files
 STUDENT_DETAILS_FILE = STUDENTS_DIR / "student_details.csv"
 LBPH_MODEL_FILE = MODELS_DIR / "lbph_model.yml"
-
+LABEL_MAP_FILE = MODELS_DIR / "label_map.json"
 
 # OpenCV's built-in Haar Cascade file
 HAAR_CASCADE_PATH = (
