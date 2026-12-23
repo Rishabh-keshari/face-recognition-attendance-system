@@ -67,6 +67,15 @@ def register_student(student_id, name):
     if any(char in student_id for char in "\r\n"):
         raise ValueError("Student ID cannot contain line breaks.")
 
+    if (
+      len(student_id) > 64
+      or not student_id.isascii()
+      or not all(char.isalnum() or char in "_-" for char in student_id)
+    ):
+     raise ValueError(
+         "Student ID can contain only letters, numbers, hyphens and underscores."
+     )
+
     if any(char in name for char in "\r\n"):
         raise ValueError("Student name cannot contain line breaks.")
 
